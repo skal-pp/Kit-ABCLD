@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Radar, RadarChart, PolarGrid, PolarAngleAxis, ResponsiveContainer, Tooltip } from 'recharts';
 import { Activity, LearningType } from '../types';
@@ -21,7 +20,7 @@ const renderCustomPolarAngleAxis = ({ payload, x, y, cx, cy, ...rest }: any) => 
       y={y + (y - cy) / 10}
       x={x + (x - cx) / 10}
       fill={color}
-      fontSize="10"
+      fontSize="12"
       fontWeight="900"
       className="uppercase tracking-tighter"
     >
